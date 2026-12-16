@@ -10,13 +10,13 @@ I recently finished an Associate of Science in Cybersecurity to put a name to a 
 
 I wrote up what I've learned at that intersection — the recurring, unglamorous vulnerabilities I've seen in the field, why GPS/timing integrity belongs in the same resilience conversation as cybersecurity, and a practical, no-budget-required self-assessment checklist for operators who don't have a security team.
 
-Full write-up and a companion tool on GitHub: [link]
+Full write-up and a companion tool on GitHub: https://github.com/Silva029/vsat-ground-segment-resilience
 
 #SATCOM #Cybersecurity #VSAT #CriticalInfrastructure #RuralBroadband #BEAD #GPS #PNT
 
 ---
 
 NOTES FOR YOU:
-- Swap in your actual GitHub repo link before posting.
+- GitHub link above is already filled in.
 - Consider ending with a genuine question (e.g., "Curious whether others doing rural satellite deployment have run into GPS interference in the field — what have you seen?") to invite replies, which is itself a small, real, dated signal of engagement.
 - If you present this at a local IEEE or SSPI chapter meeting, document the date/venue (an agenda, an event listing, a photo) as a second, independent piece of evidence beyond the post itself.

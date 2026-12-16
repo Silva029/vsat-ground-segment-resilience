@@ -67,4 +67,4 @@ I'm continuing to develop this work — including a practical, field-oriented se
 - The White House, Executive Order, *Strengthening National Resilience Through Responsible Use of Positioning, Navigation, and Timing Services*; CISA, [Positioning, Navigation, and Timing](https://www.cisa.gov/topics/risk-management/positioning-navigation-and-timing).
 - NTIA, [Broadband Equity, Access, and Deployment (BEAD) Program](https://www.ntia.gov/funding-programs/high-speed-internet-programs/broadband-equity-access-and-deployment-bead-program) — $42.45 billion nationwide broadband-equity program.
 
-*Edinson Silva is a satellite communications engineer with a background in VSAT ground-segment design and operations across Latin America, and a recent graduate of Lumos College's cybersecurity program. Connect on [LinkedIn](#) or follow ongoing work on [GitHub](#).*
+*Edinson Silva is a satellite communications engineer with a background in VSAT ground-segment design and operations across Latin America, and a recent graduate of Lumos College's cybersecurity program. Connect on LinkedIn or follow ongoing work on [GitHub](https://github.com/Silva029/vsat-ground-segment-resilience).*
