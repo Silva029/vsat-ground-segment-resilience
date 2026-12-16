@@ -1,6 +1,6 @@
 # Securing the Ground Segment: Cybersecurity and GPS/PNT Resilience for America's Satellite-Connected Rural Networks
 
-**By Edinson Silva | Satellite communications engineer · Cybersecurity (A.S.), Lumos College**
+**By Edinson Silva | Satellite communications engineer · Cybersecurity (A.S.)**
 
 ## Why I'm writing this
 
@@ -67,4 +67,4 @@ I'm continuing to develop this work — including a practical, field-oriented se
 - The White House, Executive Order, *Strengthening National Resilience Through Responsible Use of Positioning, Navigation, and Timing Services*; CISA, [Positioning, Navigation, and Timing](https://www.cisa.gov/topics/risk-management/positioning-navigation-and-timing).
 - NTIA, [Broadband Equity, Access, and Deployment (BEAD) Program](https://www.ntia.gov/funding-programs/high-speed-internet-programs/broadband-equity-access-and-deployment-bead-program) — $42.45 billion nationwide broadband-equity program.
 
-*Edinson Silva is a satellite communications engineer with a background in VSAT ground-segment design and operations across Latin America, and a recent graduate of Lumos College's cybersecurity program. Connect on LinkedIn or follow ongoing work on [GitHub](https://github.com/Silva029/vsat-ground-segment-resilience).*
+*I am a satellite communications engineer with a background in VSAT ground-segment design and operations across Latin America, and a recent graduate of Lumos College's cybersecurity program. Connect on LinkedIn or follow ongoing work on [GitHub](https://github.com/Silva029/vsat-ground-segment-resilience).*
