@@ -1,6 +1,3 @@
-LINKEDIN POST DRAFT (edit freely — this is meant to sound like you, not like a press release)
-
----
 
 For about ten years I built and operated VSAT ground infrastructure across Latin America — hub systems, teleports, remote terminals on iDirect, Gilat, Newtec, and Hughes platforms — connecting places terrestrial networks don't reach: remote islands, fishing fleets, rural cellular backhaul.
 
@@ -14,9 +11,4 @@ Full write-up and a companion tool on GitHub: https://github.com/Silva029/vsat-g
 
 #SATCOM #Cybersecurity #VSAT #CriticalInfrastructure #RuralBroadband #BEAD #GPS #PNT
 
----
 
-NOTES FOR YOU:
-- GitHub link above is already filled in.
-- Consider ending with a genuine question (e.g., "Curious whether others doing rural satellite deployment have run into GPS interference in the field — what have you seen?") to invite replies, which is itself a small, real, dated signal of engagement.
-- If you present this at a local IEEE or SSPI chapter meeting, document the date/venue (an agenda, an event listing, a photo) as a second, independent piece of evidence beyond the post itself.
